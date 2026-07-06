@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=junaidahmeddev&theme=dark" alt="junaidahmeddev's streak" />
+  <img src="https://streak-stats.demolab.com/?user=junaidahmeddev&theme=dark" alt="junaidahmeddev's streak" />
 </p>
 
 ---
