@@ -49,7 +49,7 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=junaidahmeddev&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="Junaid's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=junaidahmeddev&theme=dark" alt="Junaid's GitHub Stats" />
 </p>
 
 <p align="center">
